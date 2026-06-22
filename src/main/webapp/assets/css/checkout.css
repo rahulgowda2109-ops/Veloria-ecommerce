@@ -1,0 +1,211 @@
+.checkout-section{
+
+    min-height:100vh;
+
+    background:#02140d;
+
+    padding:160px 8% 100px;
+}
+
+/* TITLE */
+
+.checkout-title{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:72px;
+
+    margin-bottom:70px;
+}
+
+/* LAYOUT */
+
+.checkout-container{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:40px;
+}
+
+/* FORM */
+
+.checkout-form{
+
+    background:rgba(255,255,255,0.03);
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    color:white;
+}
+
+.checkout-form h2{
+
+    margin-bottom:30px;
+
+    font-size:36px;
+}
+
+.checkout-input,
+.checkout-textarea{
+
+    width:100%;
+
+    padding:20px;
+
+    margin-bottom:25px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,0.05);
+
+    color:white;
+
+    font-size:18px;
+}
+
+.checkout-textarea{
+
+    min-height:150px;
+
+    resize:none;
+}
+
+/* SUMMARY */
+
+.checkout-summary{
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    color:white;
+
+    height:fit-content;
+}
+
+.checkout-summary h2{
+
+    margin-bottom:35px;
+
+    font-size:36px;
+}
+
+.summary-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    font-size:28px;
+}
+
+/* BUTTON */
+
+.place-order-btn{
+
+    width:100%;
+
+    border:none;
+
+    padding:22px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+            135deg,
+            #d97cff,
+            #8f5cff);
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    cursor:pointer;
+}
+/* TOTAL */
+
+.total-row{
+
+    margin-top:30px;
+
+    padding-top:25px;
+
+    border-top:1px solid rgba(255,255,255,0.1);
+
+    font-size:28px;
+
+    font-weight:800;
+}
+
+/* SECURE BOX */
+
+.secure-box{
+
+    margin-top:40px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    background:#102419;
+
+    color:#d4ff7f;
+
+    text-align:center;
+
+    font-size:18px;
+
+    font-weight:700;
+}
+/* PAYMENT METHODS */
+
+.payment-method-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-bottom:30px;
+}
+
+.payment-option{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:20px;
+
+    color:white;
+
+    font-weight:600;
+}
+
+.payment-option input{
+
+    width:18px;
+
+    height:18px;
+
+    accent-color:#7b00ff;
+}

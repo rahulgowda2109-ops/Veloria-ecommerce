@@ -1,0 +1,488 @@
+.admin-dashboard{
+
+    min-height:100vh;
+
+    background:#02140d;
+
+    padding:120px 80px;
+}
+
+/* CONTAINER */
+
+.dashboard-container{
+
+    max-width:1500px;
+
+    margin:auto;
+}
+
+/* TITLE */
+
+.dashboard-title{
+
+    color:white;
+
+    font-size:78px;
+
+    text-align:center;
+
+    margin-bottom:80px;
+
+    font-weight:900;
+
+    letter-spacing:1px;
+}
+
+/* ================= ANALYTICS ================= */
+
+.analytics-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+    margin-bottom:80px;
+}
+
+/* ANALYTICS CARD */
+
+.analytics-card{
+
+    min-height:260px;
+
+    background:
+    linear-gradient(
+            145deg,
+            rgba(255,255,255,0.05),
+            rgba(255,255,255,0.02));
+
+    border:1px solid rgba(217,124,255,0.15);
+
+    border-radius:35px;
+
+    padding:45px 35px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    transition:0.35s;
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:
+    0 0 20px rgba(217,124,255,0.05);
+
+    overflow:hidden;
+}
+
+.analytics-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#d97cff;
+
+    box-shadow:
+    0 0 35px rgba(217,124,255,0.18);
+}
+
+/* NUMBER */
+
+.analytics-card h2{
+
+    font-size:58px;
+
+    color:white;
+
+    font-weight:900;
+
+    margin-bottom:20px;
+
+    line-height:1.1;
+
+    word-break:break-word;
+
+    overflow-wrap:break-word;
+
+    max-width:100%;
+}
+
+/* REVENUE FIX */
+
+.analytics-card:last-child h2{
+
+    font-size:46px;
+
+    line-height:1.2;
+}
+
+/* LABEL */
+
+.analytics-card p{
+
+    color:#d7d7d7;
+
+    font-size:24px;
+
+    font-weight:600;
+
+    letter-spacing:0.5px;
+}
+
+/* ================= SALES CHART ================= */
+
+.sales-chart-box{
+
+    background:
+    linear-gradient(
+            145deg,
+            rgba(255,255,255,0.04),
+            rgba(255,255,255,0.02));
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:40px;
+
+    padding:50px;
+
+    margin-bottom:80px;
+}
+
+.chart-title{
+
+    color:white;
+
+    font-size:54px;
+
+    margin-bottom:50px;
+
+    font-weight:800;
+}
+
+/* CHART AREA */
+
+.chart-bars{
+
+    height:420px;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:space-between;
+
+    gap:30px;
+}
+
+/* INDIVIDUAL ITEM */
+
+.chart-item{
+
+    flex:1;
+
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-end;
+
+    align-items:center;
+
+    gap:16px;
+}
+
+/* BAR */
+
+.chart-bar{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    padding-top:20px;
+
+    border-radius:28px 28px 0 0;
+
+    background:
+    linear-gradient(
+            180deg,
+            #b100ff,
+            #6a00a3);
+
+    transition:0.3s;
+
+    box-shadow:
+    0 0 20px rgba(177,0,255,0.25);
+}
+
+.chart-bar:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 0 30px rgba(177,0,255,0.45);
+}
+
+/* VALUE */
+
+.chart-value{
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:800;
+}
+
+/* LABEL */
+
+.chart-label{
+
+    color:#ffffff;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+/* ================= RECENT ORDERS ================= */
+
+.recent-orders-box{
+
+    background:
+    linear-gradient(
+            145deg,
+            rgba(255,255,255,0.04),
+            rgba(255,255,255,0.02));
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:35px;
+
+    padding:40px;
+
+    margin-bottom:80px;
+}
+
+.recent-orders-title{
+
+    color:white;
+
+    font-size:42px;
+
+    margin-bottom:35px;
+
+    font-weight:800;
+}
+
+.recent-orders-table{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+/* TABLE HEAD */
+
+.table-head{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr 1fr;
+
+    color:#d97cff;
+
+    font-size:20px;
+
+    font-weight:800;
+
+    padding-bottom:15px;
+
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+/* TABLE ROW */
+
+.table-row{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr 1fr;
+
+    align-items:center;
+
+    background:rgba(255,255,255,0.03);
+
+    border-radius:18px;
+
+    padding:18px 22px;
+
+    color:white;
+
+    font-size:18px;
+}
+
+.status-badge{
+
+    width:fit-content;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    background:#7b00ff;
+
+    font-size:14px;
+
+    font-weight:700;
+}
+
+/* ================= ACTIONS ================= */
+
+.dashboard-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+}
+
+/* ACTION CARD */
+
+.dashboard-card{
+
+    height:220px;
+
+    border-radius:35px;
+
+    background:
+    linear-gradient(
+            145deg,
+            rgba(255,255,255,0.04),
+            rgba(255,255,255,0.02));
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:34px;
+
+    font-weight:700;
+
+    transition:0.35s;
+
+    box-shadow:
+    0 0 20px rgba(0,0,0,0.25);
+
+    text-align:center;
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#d97cff;
+
+    color:#d97cff;
+
+    background:
+    linear-gradient(
+            145deg,
+            rgba(217,124,255,0.08),
+            rgba(255,255,255,0.03));
+
+    box-shadow:
+    0 0 35px rgba(217,124,255,0.18);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+    .dashboard-grid{
+
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:768px){
+
+    .admin-dashboard{
+
+        padding:100px 30px;
+    }
+
+    .dashboard-title{
+
+        font-size:52px;
+    }
+
+    .analytics-card h2{
+
+        font-size:46px;
+    }
+
+    .analytics-card:last-child h2{
+
+        font-size:38px;
+    }
+
+    .analytics-card p{
+
+        font-size:20px;
+    }
+
+    .dashboard-card{
+
+        height:180px;
+
+        font-size:28px;
+    }
+
+    .chart-title{
+
+        font-size:38px;
+    }
+
+    .chart-bars{
+
+        height:320px;
+    }
+
+    .chart-value{
+
+        font-size:18px;
+    }
+
+    .chart-label{
+
+        font-size:16px;
+    }
+}
